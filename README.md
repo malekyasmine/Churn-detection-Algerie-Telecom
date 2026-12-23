@@ -1,3 +1,5 @@
+**Français** | [English](README.en.md)
+
 # Détection du churn – Algérie Télécom
 
 Projet réalisé pendant mon stage chez Algérie Télécom. C'est mon premier projet d'IA : une exploration du Machine Learning et du Deep Learning à travers un pipeline complet, de la préparation des données à une application de prédiction.
@@ -56,7 +58,8 @@ Modèle sauvegardé pour l'application (`Final_Model_save.ipynb`) :
 ## Structure du repo
 
 ```
-├── README.md
+├── README.md                     # Version française
+├── README.en.md                  # Version anglaise
 ├── requirements.txt
 └── Churn/
     ├── main_churnAT.ipynb        # Exploration et comparaison des modèles
